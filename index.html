@@ -16,7 +16,7 @@ html,body{margin:0;padding:0;width:100%}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;min-height:100vh;-webkit-font-smoothing:antialiased}
 button{font-family:inherit}
 
-/* ===== STATE SCREENS ===== */
+/* STATE SCREENS */
 .state-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--bg);z-index:100;overflow-y:auto}
 .state-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px 24px;text-align:center;max-width:340px;width:100%;box-shadow:0 12px 32px rgba(6,104,168,.08)}
 .state-icon{width:64px;height:64px;border-radius:18px;margin:0 auto 18px;background:linear-gradient(145deg,var(--ocean-2),var(--ocean-dark));display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(6,104,168,.3)}
@@ -27,7 +27,7 @@ button{font-family:inherit}
 .spinner{width:56px;height:56px;border-radius:50%;margin:0 auto 18px;border:4px solid #d3e9f9;border-top-color:var(--ocean-2);animation:spin .9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-/* ===== HEADER ===== */
+/* HEADER */
 .hdr{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .brand{display:flex;align-items:center;gap:9px;min-width:0}
 .logo{width:38px;height:38px;border-radius:11px;flex:0 0 auto;background:linear-gradient(145deg,var(--ocean-2),var(--ocean-dark));display:grid;place-items:center;color:#fff;box-shadow:0 6px 14px rgba(6,104,168,.28)}
@@ -35,7 +35,7 @@ button{font-family:inherit}
 .brand-sub{font-size:10.5px;color:var(--muted);line-height:1.25;margin-top:2px}
 .chip{display:flex;align-items:center;gap:6px;background:#eef6fc;border:1px solid var(--line);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:800;color:var(--ocean-dark);white-space:nowrap;flex:0 0 auto}
 
-/* ===== HERO ===== */
+/* HERO */
 .hero{position:relative;height:215px;overflow:hidden;background:var(--ocean-dark)}
 .hero img{width:100%;height:100%;object-fit:cover;display:block}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,63,102,.45) 0%,rgba(4,63,102,.72) 55%,rgba(4,63,102,.93) 100%)}
@@ -43,17 +43,17 @@ button{font-family:inherit}
 .hero h1{margin:0 0 6px;font-size:22px;line-height:1.25;font-weight:800;color:#fff;letter-spacing:-.3px}
 .hero p{margin:0;font-size:12.5px;line-height:1.45;color:#e6f3fb}
 
-/* ===== BADGES ===== */
+/* BADGES */
 .badges{display:flex;gap:8px;padding:12px 14px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);scrollbar-width:none}
 .badges::-webkit-scrollbar{display:none}
 .badges span{font-size:11.5px;font-weight:800;color:var(--ocean);background:#eaf5fd;border:1px solid #d3e9f9;padding:7px 12px;border-radius:999px;white-space:nowrap}
 
-/* ===== WRAP ===== */
+/* WRAP */
 .wrap{padding:14px 14px 40px;max-width:620px;margin:0 auto;width:100%}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 8px 24px rgba(6,104,168,.07)}
 .form-title{font-size:16px;font-weight:800;margin:0 0 14px;letter-spacing:-.2px}
 
-/* ===== FIELDS ===== */
+/* FIELDS */
 .field{margin-bottom:14px}
 label{display:block;font-size:12.5px;font-weight:700;color:#33546b;margin-bottom:6px}
 .input,.select{width:100%;height:50px;border:1.5px solid var(--line);border-radius:12px;background:#f8fbfe;padding:0 13px;font-size:15px;color:var(--ink);font-family:inherit;outline:none;transition:border-color .16s,background .16s,box-shadow .16s;appearance:none;-webkit-appearance:none}
@@ -71,7 +71,7 @@ label{display:block;font-size:12.5px;font-weight:700;color:#33546b;margin-bottom
 .btn-submit:active{transform:translateY(1px);box-shadow:0 6px 14px rgba(6,104,168,.28)}
 .btn-submit:disabled{opacity:.7;cursor:not-allowed}
 
-/* ===== SUCCESS ===== */
+/* SUCCESS */
 .success{text-align:center;padding:26px 16px}
 .ok-circle{width:74px;height:74px;border-radius:50%;margin:0 auto 16px;background:linear-gradient(145deg,#16a34a,#0f7a37);color:#fff;display:grid;place-items:center;font-size:38px;font-weight:800;box-shadow:0 12px 26px rgba(22,163,74,.32);animation:pop .45s cubic-bezier(.2,1.4,.5,1)}
 @keyframes pop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}
@@ -85,97 +85,63 @@ label{display:block;font-size:12.5px;font-weight:700;color:#33546b;margin-bottom
 .btn-ghost{width:100%;height:50px;border-radius:13px;border:1.5px solid var(--ocean);background:#fff;color:var(--ocean);font-weight:800;font-size:14.5px;font-family:inherit;cursor:pointer}
 .btn-ghost:active{background:#eaf5fd}
 
-/* ===== FOOTER ===== */
+/* FOOTER */
 .foot{text-align:center;font-size:11.5px;color:var(--muted);padding:4px 16px 30px;line-height:1.6}
 
-/* ===== TOAST ===== */
+/* TOAST */
 .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,140%);background:#0e2130;color:#fff;padding:12px 18px;border-radius:12px;font-size:13px;font-weight:600;max-width:92vw;z-index:200;text-align:center;box-shadow:0 14px 32px rgba(0,0,0,.28);transition:transform .35s cubic-bezier(.2,1.1,.4,1);pointer-events:none}
 .toast.show{transform:translate(-50%,0)}
 </style>
 </head>
 <body>
 
-<!-- STATE SCREENS -->
 <div id="siteLoading" class="state-screen">
-  <div class="state-card">
-    <div class="spinner"></div>
-    <h2>Loading</h2>
-    <p>Please wait a moment…</p>
-  </div>
+  <div class="state-card"><div class="spinner"></div><h2>Loading</h2><p>Please wait a moment…</p></div>
 </div>
-
 <div id="siteLocked" class="state-screen" hidden>
   <div class="state-card">
     <div class="state-icon lock">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="11" width="18" height="11" rx="2"/>
-        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-      </svg>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
     </div>
-    <h2>Applications are closed</h2>
-    <p>This site is temporarily unavailable. Please check back later.</p>
+    <h2>Applications are closed</h2><p>This site is temporarily unavailable. Please check back later.</p>
   </div>
 </div>
-
 <div id="siteNotConfigured" class="state-screen" hidden>
   <div class="state-card">
     <div class="state-icon warn">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>
-      </svg>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
     </div>
-    <h2>Not configured yet</h2>
-    <p>This site hasn't been set up by the administrator. Please check back later.</p>
+    <h2>Not configured yet</h2><p>This site hasn't been set up by the administrator. Please check back later.</p>
   </div>
 </div>
-
 <div id="siteError" class="state-screen" hidden>
   <div class="state-card">
     <div class="state-icon warn">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>
-      </svg>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
     </div>
-    <h2>Cannot reach the server</h2>
-    <p>Please check your connection and reload the page.</p>
+    <h2>Cannot reach the server</h2><p>Please check your connection and reload the page.</p>
   </div>
 </div>
 
-<!-- MAIN SITE -->
 <div id="siteMain" hidden>
-
   <header class="hdr">
     <div class="brand">
       <div class="logo">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="7" width="20" height="14" rx="2.5"/>
-          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
-        </svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
       </div>
-      <div>
-        <div class="brand-name">Global Careers</div>
-        <div class="brand-sub" id="brandSub">Official job application portal</div>
-      </div>
+      <div><div class="brand-name">Global Careers</div><div class="brand-sub" id="brandSub">Official job application portal</div></div>
     </div>
     <div class="chip"><span id="chipFlag">🌐</span><span id="chipName">—</span></div>
   </header>
 
   <section class="hero">
     <img id="heroImg" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80" alt="Professionals">
-    <div class="hero-in">
-      <h1 id="heroTitle">Apply for a Job</h1>
-      <p id="heroSub">Verified employers · High monthly pay · Free application</p>
-    </div>
+    <div class="hero-in"><h1 id="heroTitle">Apply for a Job</h1><p id="heroSub">Verified employers · High monthly pay · Free application</p></div>
   </section>
 
-  <div class="badges">
-    <span id="badge1">High pay</span>
-    <span id="badge2">Free</span>
-    <span id="badge3">Fast</span>
-  </div>
+  <div class="badges"><span id="badge1">High pay</span><span id="badge2">Free</span><span id="badge3">Fast</span></div>
 
   <main class="wrap">
-
     <form class="card" id="applyForm" novalidate>
       <h2 class="form-title" id="formTitle">Job Application Form</h2>
 
@@ -208,6 +174,11 @@ label{display:block;font-size:12.5px;font-weight:700;color:#33546b;margin-bottom
         <select class="select" id="state"></select>
       </div>
 
+      <div class="field" id="otherStateWrap" hidden>
+        <label for="otherState" id="otherStateLabel">Enter your state / region</label>
+        <input class="input" id="otherState" type="text" autocomplete="off" placeholder="Type your state name">
+      </div>
+
       <div class="field">
         <label for="age" id="ageLabel">Age</label>
         <input class="input" id="age" type="number" inputmode="numeric" min="18" max="60">
@@ -228,7 +199,6 @@ label{display:block;font-size:12.5px;font-weight:700;color:#33546b;margin-bottom
       <div class="summary" id="summary"></div>
       <button type="button" class="btn-ghost" id="againBtn">Submit another application</button>
     </section>
-
   </main>
 
   <div class="foot" id="footer">© 2025 Global Careers. All rights reserved.</div>
@@ -254,27 +224,135 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db  = getFirestore(app);
 
+/* ============================================================
+   COUNTRIES — complete list of states / provinces / regions
+   ============================================================ */
 const COUNTRIES = {
-  GE:{name:"Georgia",flag:"🇬🇪",code:"+995",lang:"ka",states:["Tbilisi","Adjara","Imereti","Kakheti","Kvemo Kartli","Shida Kartli","Samegrelo-Zemo Svaneti","Guria","Samtskhe-Javakheti","Mtskheta-Mtianeti"]},
-  KH:{name:"Cambodia",flag:"🇰🇭",code:"+855",lang:"km",states:["Phnom Penh","Siem Reap","Battambang","Sihanoukville","Kampong Cham","Kandal","Takeo","Kampot"]},
-  TH:{name:"Thailand",flag:"🇹🇭",code:"+66",lang:"th",states:["Bangkok","Chiang Mai","Phuket","Chonburi","Khon Kaen","Songkhla","Nakhon Ratchasima","Udon Thani"]},
-  AR:{name:"Argentina",flag:"🇦🇷",code:"+54",lang:"es",states:["Buenos Aires","Córdoba","Santa Fe","Mendoza","Tucumán","Salta","Entre Ríos","Misiones"]},
-  VE:{name:"Venezuela",flag:"🇻🇪",code:"+58",lang:"es",states:["Distrito Capital","Zulia","Miranda","Carabobo","Lara","Aragua","Anzoátegui","Táchira"]},
-  ES:{name:"Spain",flag:"🇪🇸",code:"+34",lang:"es",states:["Madrid","Cataluña","Andalucía","Valencia","País Vasco","Galicia","Castilla y León","Canarias"]},
-  MX:{name:"Mexico",flag:"🇲🇽",code:"+52",lang:"es",states:["Ciudad de México","Jalisco","Nuevo León","Puebla","Guanajuato","Veracruz","Yucatán","Chihuahua"]},
-  CO:{name:"Colombia",flag:"🇨🇴",code:"+57",lang:"es",states:["Bogotá","Antioquia","Valle del Cauca","Atlántico","Cundinamarca","Santander","Bolívar","Risaralda"]},
-  BR:{name:"Brazil",flag:"🇧🇷",code:"+55",lang:"pt",states:["São Paulo","Rio de Janeiro","Minas Gerais","Bahia","Paraná","Rio Grande do Sul","Pernambuco","Ceará"]},
-  PT:{name:"Portugal",flag:"🇵🇹",code:"+351",lang:"pt",states:["Lisboa","Porto","Braga","Faro","Coimbra","Setúbal","Aveiro","Madeira"]},
-  QA:{name:"Qatar",flag:"🇶🇦",code:"+974",lang:"ar",states:["Doha","Al Rayyan","Al Wakrah","Al Khor","Umm Salal","Al Daayen"]},
-  AE:{name:"United Arab Emirates",flag:"🇦🇪",code:"+971",lang:"ar",states:["Dubai","Abu Dhabi","Sharjah","Ajman","Ras Al Khaimah","Fujairah","Umm Al Quwain"]},
-  SA:{name:"Saudi Arabia",flag:"🇸🇦",code:"+966",lang:"ar",states:["Riyadh","Jeddah","Makkah","Madinah","Dammam","Khobar","Abha"]},
-  ID:{name:"Indonesia",flag:"🇮🇩",code:"+62",lang:"id",states:["Jakarta","Jawa Barat","Jawa Timur","Jawa Tengah","Bali","Sumatera Utara","Sulawesi Selatan","Banten"]},
-  DE:{name:"Germany",flag:"🇩🇪",code:"+49",lang:"de",states:["Bayern","Baden-Württemberg","Nordrhein-Westfalen","Hessen","Berlin","Hamburg","Niedersachsen","Sachsen"]},
-  FR:{name:"France",flag:"🇫🇷",code:"+33",lang:"fr",states:["Île-de-France","Auvergne-Rhône-Alpes","Provence-Alpes-Côte d'Azur","Occitanie","Nouvelle-Aquitaine","Hauts-de-France","Grand Est","Bretagne"]},
-  US:{name:"United States",flag:"🇺🇸",code:"+1",lang:"en",states:["California","Texas","New York","Florida","Illinois","Georgia","Arizona","Washington"]},
-  GB:{name:"United Kingdom",flag:"🇬🇧",code:"+44",lang:"en",states:["England","Scotland","Wales","Northern Ireland"]},
-  CA:{name:"Canada",flag:"🇨🇦",code:"+1",lang:"en",states:["Ontario","Quebec","British Columbia","Alberta","Manitoba","Saskatchewan","Nova Scotia"]},
-  AU:{name:"Australia",flag:"🇦🇺",code:"+61",lang:"en",states:["New South Wales","Victoria","Queensland","Western Australia","South Australia","Tasmania"]}
+  GE:{name:"Georgia",flag:"🇬🇪",code:"+995",lang:"ka",states:[
+    "Tbilisi","Abkhazia","Adjara","Guria","Imereti","Kakheti","Kvemo Kartli",
+    "Mtskheta-Mtianeti","Racha-Lechkhumi and Kvemo Svaneti","Samegrelo-Zemo Svaneti",
+    "Samtskhe-Javakheti","Shida Kartli"
+  ]},
+  KH:{name:"Cambodia",flag:"🇰🇭",code:"+855",lang:"km",states:[
+    "Banteay Meanchey","Battambang","Kampong Cham","Kampong Chhnang","Kampong Speu",
+    "Kampong Thom","Kampot","Kandal","Kep","Koh Kong","Kratie","Mondulkiri",
+    "Oddar Meanchey","Pailin","Phnom Penh","Preah Sihanouk","Preah Vihear",
+    "Prey Veng","Pursat","Ratanakiri","Siem Reap","Stung Treng","Svay Rieng",
+    "Takeo","Tboung Khmum"
+  ]},
+  TH:{name:"Thailand",flag:"🇹🇭",code:"+66",lang:"th",states:[
+    "Amnat Charoen","Ang Thong","Bangkok","Bueng Kan","Buriram","Chachoengsao",
+    "Chainat","Chaiyaphum","Chanthaburi","Chiang Mai","Chiang Rai","Chonburi",
+    "Chumphon","Kalasin","Kamphaeng Phet","Kanchanaburi","Khon Kaen","Krabi",
+    "Lampang","Lamphun","Loei","Lopburi","Mae Hong Son","Maha Sarakham",
+    "Mukdahan","Nakhon Nayok","Nakhon Pathom","Nakhon Phanom","Nakhon Ratchasima",
+    "Nakhon Sawan","Nakhon Si Thammarat","Nan","Narathiwat","Nong Bua Lamphu",
+    "Nong Khai","Nonthaburi","Pathum Thani","Pattani","Phang Nga","Phatthalung",
+    "Phayao","Phetchabun","Phetchaburi","Phichit","Phitsanulok","Phra Nakhon Si Ayutthaya",
+    "Phrae","Phuket","Prachinburi","Prachuap Khiri Khan","Ranong","Ratchaburi",
+    "Rayong","Roi Et","Sa Kaeo","Sakon Nakhon","Samut Prakan","Samut Sakhon",
+    "Samut Songkhram","Saraburi","Satun","Sing Buri","Sisaket","Songkhla",
+    "Sukhothai","Suphan Buri","Surat Thani","Surin","Tak","Trang","Trat",
+    "Ubon Ratchathani","Udon Thani","Uthai Thani","Uttaradit","Yala","Yasothon"
+  ]},
+  AR:{name:"Argentina",flag:"🇦🇷",code:"+54",lang:"es",states:[
+    "Buenos Aires","Ciudad Autónoma de Buenos Aires","Catamarca","Chaco","Chubut",
+    "Córdoba","Corrientes","Entre Ríos","Formosa","Jujuy","La Pampa","La Rioja",
+    "Mendoza","Misiones","Neuquén","Río Negro","Salta","San Juan","San Luis",
+    "Santa Cruz","Santa Fe","Santiago del Estero","Tierra del Fuego","Tucumán"
+  ]},
+  VE:{name:"Venezuela",flag:"🇻🇪",code:"+58",lang:"es",states:[
+    "Amazonas","Anzoátegui","Apure","Aragua","Barinas","Bolívar","Carabobo",
+    "Cojedes","Delta Amacuro","Falcón","Guárico","Lara","Mérida","Miranda",
+    "Monagas","Nueva Esparta","Portuguesa","Sucre","Táchira","Trujillo",
+    "Vargas","Yaracuy","Zulia","Distrito Capital","Dependencias Federales"
+  ]},
+  ES:{name:"Spain",flag:"🇪🇸",code:"+34",lang:"es",states:[
+    "Andalucía","Aragón","Principado de Asturias","Islas Baleares","Canarias",
+    "Cantabria","Castilla-La Mancha","Castilla y León","Cataluña","Comunidad Valenciana",
+    "Extremadura","Galicia","La Rioja","Comunidad de Madrid","Región de Murcia",
+    "Comunidad Foral de Navarra","País Vasco","Ceuta","Melilla"
+  ]},
+  MX:{name:"Mexico",flag:"🇲🇽",code:"+52",lang:"es",states:[
+    "Aguascalientes","Baja California","Baja California Sur","Campeche","Chiapas",
+    "Chihuahua","Coahuila","Colima","Ciudad de México","Durango","Guanajuato",
+    "Guerrero","Hidalgo","Jalisco","Estado de México","Michoacán","Morelos",
+    "Nayarit","Nuevo León","Oaxaca","Puebla","Querétaro","Quintana Roo",
+    "San Luis Potosí","Sinaloa","Sonora","Tabasco","Tamaulipas","Tlaxcala",
+    "Veracruz","Yucatán","Zacatecas"
+  ]},
+  CO:{name:"Colombia",flag:"🇨🇴",code:"+57",lang:"es",states:[
+    "Amazonas","Antioquia","Arauca","Atlántico","Bolívar","Boyacá","Caldas",
+    "Caquetá","Casanare","Cauca","Cesar","Chocó","Córdoba","Cundinamarca",
+    "Guainía","Guaviare","Huila","La Guajira","Magdalena","Meta","Nariño",
+    "Norte de Santander","Putumayo","Quindío","Risaralda","San Andrés y Providencia",
+    "Santander","Sucre","Tolima","Valle del Cauca","Vaupés","Vichada","Bogotá D.C."
+  ]},
+  BR:{name:"Brazil",flag:"🇧🇷",code:"+55",lang:"pt",states:[
+    "Acre","Alagoas","Amapá","Amazonas","Bahia","Ceará","Distrito Federal",
+    "Espírito Santo","Goiás","Maranhão","Mato Grosso","Mato Grosso do Sul",
+    "Minas Gerais","Pará","Paraíba","Paraná","Pernambuco","Piauí",
+    "Rio de Janeiro","Rio Grande do Norte","Rio Grande do Sul","Rondônia",
+    "Roraima","Santa Catarina","São Paulo","Sergipe","Tocantins"
+  ]},
+  PT:{name:"Portugal",flag:"🇵🇹",code:"+351",lang:"pt",states:[
+    "Açores","Aveiro","Beja","Braga","Bragança","Castelo Branco","Coimbra",
+    "Évora","Faro","Guarda","Leiria","Lisboa","Madeira","Portalegre","Porto",
+    "Santarém","Setúbal","Viana do Castelo","Vila Real","Viseu"
+  ]},
+  QA:{name:"Qatar",flag:"🇶🇦",code:"+974",lang:"ar",states:[
+    "Al Daayen","Al Khor","Al Rayyan","Al Shamal","Al Shahaniya","Al Wakrah",
+    "Doha","Umm Salal"
+  ]},
+  AE:{name:"United Arab Emirates",flag:"🇦🇪",code:"+971",lang:"ar",states:[
+    "Abu Dhabi","Ajman","Dubai","Fujairah","Ras Al Khaimah","Sharjah","Umm Al Quwain"
+  ]},
+  SA:{name:"Saudi Arabia",flag:"🇸🇦",code:"+966",lang:"ar",states:[
+    "Al Bahah","Al Hudud ash Shamaliyah","Al Jawf","Al Madinah","Al Qassim",
+    "Ar Riyad","Asir","Ash Sharqiyah","Ha'il","Jazan","Makkah","Najran","Tabuk"
+  ]},
+  ID:{name:"Indonesia",flag:"🇮🇩",code:"+62",lang:"id",states:[
+    "Aceh","Bali","Banten","Bengkulu","DI Yogyakarta","DKI Jakarta","Gorontalo",
+    "Jambi","Jawa Barat","Jawa Tengah","Jawa Timur","Kalimantan Barat",
+    "Kalimantan Selatan","Kalimantan Tengah","Kalimantan Timur","Kalimantan Utara",
+    "Kepulauan Bangka Belitung","Kepulauan Riau","Lampung","Maluku","Maluku Utara",
+    "Nusa Tenggara Barat","Nusa Tenggara Timur","Papua","Papua Barat","Riau",
+    "Sulawesi Barat","Sulawesi Selatan","Sulawesi Tengah","Sulawesi Tenggara",
+    "Sulawesi Utara","Sumatera Barat","Sumatera Selatan","Sumatera Utara"
+  ]},
+  DE:{name:"Germany",flag:"🇩🇪",code:"+49",lang:"de",states:[
+    "Baden-Württemberg","Bayern","Berlin","Brandenburg","Bremen","Hamburg",
+    "Hessen","Mecklenburg-Vorpommern","Niedersachsen","Nordrhein-Westfalen",
+    "Rheinland-Pfalz","Saarland","Sachsen","Sachsen-Anhalt","Schleswig-Holstein","Thüringen"
+  ]},
+  FR:{name:"France",flag:"🇫🇷",code:"+33",lang:"fr",states:[
+    "Auvergne-Rhône-Alpes","Bourgogne-Franche-Comté","Bretagne","Centre-Val de Loire",
+    "Corse","Grand Est","Hauts-de-France","Île-de-France","Normandie",
+    "Nouvelle-Aquitaine","Occitanie","Pays de la Loire","Provence-Alpes-Côte d'Azur",
+    "Guadeloupe","Guyane","La Réunion","Martinique","Mayotte"
+  ]},
+  US:{name:"United States",flag:"🇺🇸",code:"+1",lang:"en",states:[
+    "Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut",
+    "Delaware","District of Columbia","Florida","Georgia","Hawaii","Idaho",
+    "Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland",
+    "Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana",
+    "Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York",
+    "North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania",
+    "Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah",
+    "Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"
+  ]},
+  GB:{name:"United Kingdom",flag:"🇬🇧",code:"+44",lang:"en",states:[
+    "England","Scotland","Wales","Northern Ireland"
+  ]},
+  CA:{name:"Canada",flag:"🇨🇦",code:"+1",lang:"en",states:[
+    "Alberta","British Columbia","Manitoba","New Brunswick",
+    "Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut",
+    "Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"
+  ]},
+  AU:{name:"Australia",flag:"🇦🇺",code:"+61",lang:"en",states:[
+    "Australian Capital Territory","New South Wales","Northern Territory",
+    "Queensland","South Australia","Tasmania","Victoria","Western Australia"
+  ]}
 };
 
 const JOBS = {
@@ -291,16 +369,16 @@ const JOBS = {
 };
 
 const I18N = {
-  en:{tagline:"Official job application portal",applyIn:"Apply for a Job in {c}",sub:"Verified employers · High monthly pay · Free application",badge1:"High pay",badge2:"Free",badge3:"Fast",formTitle:"Job Application Form",jobLabel:"Select type of work",jobPh:"Choose a job",otherJobLabel:"Enter your type of work",otherJobPh:"e.g. Hotel manager",estPay:"Estimated monthly pay",nameLabel:"Full name",namePh:"Enter your full name",phoneLabel:"Phone number",stateLabel:"Select state / region",statePh:"Choose your state",ageLabel:"Age",agePh:"e.g. 27",codeLabel:"Enter the code sent to your phone message",codePh:"6-digit code",submit:"Submit job application",submitting:"Submitting…",errAll:"Please complete all fields correctly.",errCode:"Enter the code you received on your phone.",errAge:"Age must be between 18 and 60.",errNet:"Connection error. Please try again.",successTitle:"Application submitted successfully",successSub:"Your application has been received. Our recruitment team will contact you shortly.",sName:"Name",sJob:"Job",sCountry:"Country",sPhone:"Phone",sPay:"Monthly pay",sAge:"Age",again:"Submit another application",otherOpt:"Other (not listed)",perMonth:"/month",footer:"© 2025 Global Careers. All rights reserved."},
-  es:{tagline:"Portal oficial de solicitudes de empleo",applyIn:"Solicita un empleo en {c}",sub:"Empleadores verificados · Altos salarios mensuales · Solicitud gratuita",badge1:"Buen salario",badge2:"Gratis",badge3:"Rápido",formTitle:"Formulario de solicitud de empleo",jobLabel:"Selecciona el tipo de trabajo",jobPh:"Elige un trabajo",otherJobLabel:"Escribe tu tipo de trabajo",otherJobPh:"ej. Gerente de hotel",estPay:"Salario mensual estimado",nameLabel:"Nombre completo",namePh:"Escribe tu nombre completo",phoneLabel:"Número de teléfono",stateLabel:"Selecciona provincia / región",statePh:"Elige tu provincia",ageLabel:"Edad",agePh:"ej. 27",codeLabel:"Introduce el código enviado a tu teléfono",codePh:"Código de 6 dígitos",submit:"Enviar solicitud",submitting:"Enviando…",errAll:"Completa todos los campos correctamente.",errCode:"Introduce el código que recibiste.",errAge:"La edad debe estar entre 18 y 60.",errNet:"Error de conexión. Inténtalo de nuevo.",successTitle:"Solicitud enviada con éxito",successSub:"Hemos recibido tu solicitud. Nuestro equipo te contactará pronto.",sName:"Nombre",sJob:"Trabajo",sCountry:"País",sPhone:"Teléfono",sPay:"Salario mensual",sAge:"Edad",again:"Enviar otra solicitud",otherOpt:"Otro (no listado)",perMonth:"/mes",footer:"© 2025 Global Careers. Todos los derechos reservados."},
-  pt:{tagline:"Portal oficial de candidaturas",applyIn:"Candidate-se a um emprego em {c}",sub:"Empregadores verificados · Salários mensais altos · Candidatura gratuita",badge1:"Bom salário",badge2:"Grátis",badge3:"Rápido",formTitle:"Formulário de candidatura",jobLabel:"Selecione o tipo de trabalho",jobPh:"Escolha um trabalho",otherJobLabel:"Digite o seu tipo de trabalho",otherJobPh:"ex. Gerente de hotel",estPay:"Salário mensal estimado",nameLabel:"Nome completo",namePh:"Digite seu nome completo",phoneLabel:"Número de telefone",stateLabel:"Selecione estado / região",statePh:"Escolha seu estado",ageLabel:"Idade",agePh:"ex. 27",codeLabel:"Digite o código enviado para o seu telefone",codePh:"Código de 6 dígitos",submit:"Enviar candidatura",submitting:"Enviando…",errAll:"Preencha todos os campos corretamente.",errCode:"Digite o código que você recebeu.",errAge:"A idade deve estar entre 18 e 60.",errNet:"Erro de conexão. Tente novamente.",successTitle:"Candidatura enviada com sucesso",successSub:"Recebemos sua candidatura. Nossa equipe entrará em contato em breve.",sName:"Nome",sJob:"Trabalho",sCountry:"País",sPhone:"Telefone",sPay:"Salário mensal",sAge:"Idade",again:"Enviar outra candidatura",otherOpt:"Outro (não listado)",perMonth:"/mês",footer:"© 2025 Global Careers. Todos os direitos reservados."},
-  th:{tagline:"พอร์ทัลสมัครงานอย่างเป็นทางการ",applyIn:"สมัครงานใน{c}",sub:"นายจ้างที่ผ่านการตรวจสอบ · เงินเดือนสูง · สมัครฟรี",badge1:"ค่าตอบแทนสูง",badge2:"ฟรี",badge3:"รวดเร็ว",formTitle:"แบบฟอร์มสมัครงาน",jobLabel:"เลือกประเภทงาน",jobPh:"เลือกงาน",otherJobLabel:"พิมพ์ประเภทงานของคุณ",otherJobPh:"เช่น ผู้จัดการโรงแรม",estPay:"เงินเดือนโดยประมาณ",nameLabel:"ชื่อ-นามสกุล",namePh:"กรอกชื่อ-นามสกุล",phoneLabel:"หมายเลขโทรศัพท์",stateLabel:"เลือกจังหวัด / ภูมิภาค",statePh:"เลือกจังหวัดของคุณ",ageLabel:"อายุ",agePh:"เช่น 27",codeLabel:"กรอกรหัสที่ส่งไปยังข้อความโทรศัพท์ของคุณ",codePh:"รหัส 6 หลัก",submit:"ส่งใบสมัครงาน",submitting:"กำลังส่ง…",errAll:"กรุณากรอกข้อมูลให้ครบถ้วน",errCode:"กรอกรหัสที่คุณได้รับ",errAge:"อายุต้องอยู่ระหว่าง 18 ถึง 60 ปี",errNet:"การเชื่อมต่อผิดพลาด กรุณาลองใหม่",successTitle:"ส่งใบสมัครสำเร็จ",successSub:"เราได้รับใบสมัครของคุณแล้ว ทีมงานจะติดต่อคุณโดยเร็วที่สุด",sName:"ชื่อ",sJob:"งาน",sCountry:"ประเทศ",sPhone:"โทรศัพท์",sPay:"เงินเดือน",sAge:"อายุ",again:"สมัครงานอื่นอีกครั้ง",otherOpt:"อื่น ๆ (ไม่อยู่ในรายการ)",perMonth:"/เดือน",footer:"© 2025 Global Careers สงวนลิขสิทธิ์"},
-  km:{tagline:"វេទិកាដាក់ពាក្យសុំការងារផ្លូវការ",applyIn:"ដាក់ពាក្យសុំការងារនៅ {c}",sub:"និយោជកដែលបានផ្ទៀងផ្ទាត់ · ប្រាក់ខែខ្ពស់ · ដាក់ពាក្យឥតគិតថ្លៃ",badge1:"ប្រាក់ខែខ្ពស់",badge2:"ឥតគិតថ្លៃ",badge3:"រហ័ស",formTitle:"ទម្រង់ដាក់ពាក្យសុំការងារ",jobLabel:"ជ្រើសរើសប្រភេទការងារ",jobPh:"ជ្រើសរើសការងារ",otherJobLabel:"សរសេរប្រភេទការងាររបស់អ្នក",otherJobPh:"ឧ. អ្នកគ្រប់គ្រងសណ្ឋាគារ",estPay:"ប្រាក់ខែប៉ាន់ស្មាន",nameLabel:"ឈ្មោះពេញ",namePh:"បញ្ចូលឈ្មោះពេញ",phoneLabel:"លេខទូរស័ព្ទ",stateLabel:"ជ្រើសរើសខេត្ត / តំបន់",statePh:"ជ្រើសរើសខេត្ត",ageLabel:"អាយុ",agePh:"ឧ. 27",codeLabel:"បញ្ចូលកូដដែលបានផ្ញើទៅសារទូរស័ព្ទរបស់អ្នក",codePh:"កូដ ៦ ខ្ទង់",submit:"ដាក់ស្នើពាក្យសុំការងារ",submitting:"កំពុងដាក់ស្នើ…",errAll:"សូមបំពេញគ្រប់ព័ត៌មានឲ្យបានត្រឹមត្រូវ។",errCode:"សូមបញ្ចូលកូដដែលអ្នកទទួលបាន។",errAge:"អាយុត្រូវតែចន្លោះ ១៨ ដល់ ៦០។",errNet:"បញ្ហាការតភ្ជាប់។ សូមព្យាយាមម្តងទៀត។",successTitle:"ដាក់ស្នើបានជោគជ័យ",successSub:"យើងបានទទួលពាក្យសុំរបស់អ្នក។ ក្រុមការងារនឹងទាក់ទងអ្នកឆាប់ៗ។",sName:"ឈ្មោះ",sJob:"ការងារ",sCountry:"ប្រទេស",sPhone:"ទូរស័ព្ទ",sPay:"ប្រាក់ខែ",sAge:"អាយុ",again:"ដាក់ពាក្យម្តងទៀត",otherOpt:"ផ្សេងៗ (មិនមានក្នុងបញ្ជី)",perMonth:"/ខែ",footer:"© 2025 Global Careers។ រក្សាសិទ្ធិគ្រប់យ៉ាង។"},
-  ka:{tagline:"ოფიციალური დასაქმების პორტალი",applyIn:"განაცხადე სამუშაოზე — {c}",sub:"დადასტურებული დამსაქმებლები · მაღალი თვიური ხელფასი · უფასო განაცხადი",badge1:"მაღალი ხელფასი",badge2:"უფასო",badge3:"სწრაფი",formTitle:"სამუშაოს განაცხადის ფორმა",jobLabel:"აირჩიე სამუშაოს ტიპი",jobPh:"აირჩიე სამუშაო",otherJobLabel:"შეიყვანე შენი სამუშაოს ტიპი",otherJobPh:"მაგ. სასტუმროს მენეჯერი",estPay:"სავარაუდო თვიური ხელფასი",nameLabel:"სრული სახელი",namePh:"შეიყვანე სრული სახელი",phoneLabel:"ტელეფონის ნომერი",stateLabel:"აირჩიე რეგიონი",statePh:"აირჩიე რეგიონი",ageLabel:"ასაკი",agePh:"მაგ. 27",codeLabel:"შეიყვანე ტელეფონზე გამოგზავნილი კოდი",codePh:"6-ნიშნა კოდი",submit:"განაცხადის გაგზავნა",submitting:"იგზავნება…",errAll:"გთხოვთ, სწორად შეავსოთ ყველა ველი.",errCode:"შეიყვანე მიღებული კოდი.",errAge:"ასაკი უნდა იყოს 18-დან 60-მდე.",errNet:"კავშირის შეცდომა. სცადე ხელახლა.",successTitle:"განაცხადი წარმატებით გაიგზავნა",successSub:"თქვენი განაცხადი მიღებულია. ჩვენი გუნდი მალე დაგიკავშირდებათ.",sName:"სახელი",sJob:"სამუშაო",sCountry:"ქვეყანა",sPhone:"ტელეფონი",sPay:"თვიური ხელფასი",sAge:"ასაკი",again:"ახალი განაცხადის გაგზავნა",otherOpt:"სხვა (სიაში არ არის)",perMonth:"/თვე",footer:"© 2025 Global Careers. ყველა უფლება დაცულია."},
-  ar:{tagline:"بوابة التقديم على الوظائف الرسمية",applyIn:"تقدّم لوظيفة في {c}",sub:"أصحاب عمل موثّقون · رواتب شهرية عالية · التقديم مجاني",badge1:"راتب عالٍ",badge2:"مجاني",badge3:"سريع",formTitle:"نموذج طلب وظيفة",jobLabel:"اختر نوع العمل",jobPh:"اختر وظيفة",otherJobLabel:"اكتب نوع عملك",otherJobPh:"مثال: مدير فندق",estPay:"الراتب الشهري المتوقع",nameLabel:"الاسم الكامل",namePh:"أدخل اسمك الكامل",phoneLabel:"رقم الهاتف",stateLabel:"اختر المنطقة / المحافظة",statePh:"اختر منطقتك",ageLabel:"العمر",agePh:"مثال: 27",codeLabel:"أدخل الرمز المرسل إلى رسالة هاتفك",codePh:"رمز من 6 أرقام",submit:"إرسال طلب التوظيف",submitting:"جارٍ الإرسال…",errAll:"يرجى إكمال جميع الحقول بشكل صحيح.",errCode:"أدخل الرمز الذي استلمته.",errAge:"يجب أن يكون العمر بين 18 و60.",errNet:"خطأ في الاتصال. حاول مرة أخرى.",successTitle:"تم إرسال الطلب بنجاح",successSub:"تم استلام طلبك. سيتواصل معك فريقنا قريبًا.",sName:"الاسم",sJob:"الوظيفة",sCountry:"الدولة",sPhone:"الهاتف",sPay:"الراتب الشهري",sAge:"العمر",again:"تقديم طلب آخر",otherOpt:"أخرى (غير مدرجة)",perMonth:"/شهر",footer:"© 2025 Global Careers. جميع الحقوق محفوظة."},
-  id:{tagline:"Portal lamaran kerja resmi",applyIn:"Lamar Pekerjaan di {c}",sub:"Pemberi kerja terverifikasi · Gaji bulanan tinggi · Lamaran gratis",badge1:"Gaji tinggi",badge2:"Gratis",badge3:"Cepat",formTitle:"Formulir Lamaran Kerja",jobLabel:"Pilih jenis pekerjaan",jobPh:"Pilih pekerjaan",otherJobLabel:"Tulis jenis pekerjaan Anda",otherJobPh:"mis. Manajer hotel",estPay:"Perkiraan gaji bulanan",nameLabel:"Nama lengkap",namePh:"Masukkan nama lengkap",phoneLabel:"Nomor telepon",stateLabel:"Pilih provinsi / wilayah",statePh:"Pilih provinsi Anda",ageLabel:"Usia",agePh:"mis. 27",codeLabel:"Masukkan kode yang dikirim ke pesan ponsel Anda",codePh:"Kode 6 digit",submit:"Kirim lamaran kerja",submitting:"Mengirim…",errAll:"Lengkapi semua kolom dengan benar.",errCode:"Masukkan kode yang Anda terima.",errAge:"Usia harus antara 18 dan 60.",errNet:"Kesalahan koneksi. Coba lagi.",successTitle:"Lamaran berhasil dikirim",successSub:"Lamaran Anda telah kami terima. Tim kami akan segera menghubungi Anda.",sName:"Nama",sJob:"Pekerjaan",sCountry:"Negara",sPhone:"Telepon",sPay:"Gaji bulanan",sAge:"Usia",again:"Kirim lamaran lain",otherOpt:"Lainnya (tidak terdaftar)",perMonth:"/bulan",footer:"© 2025 Global Careers. Hak cipta dilindungi."},
-  de:{tagline:"Offizielles Bewerbungsportal",applyIn:"Jetzt bewerben für einen Job in {c}",sub:"Geprüfte Arbeitgeber · Hohes Monatsgehalt · Kostenlose Bewerbung",badge1:"Hohes Gehalt",badge2:"Kostenlos",badge3:"Schnell",formTitle:"Bewerbungsformular",jobLabel:"Wähle die Art der Arbeit",jobPh:"Job wählen",otherJobLabel:"Gib deine Art der Arbeit ein",otherJobPh:"z. B. Hotelmanager",estPay:"Geschätztes Monatsgehalt",nameLabel:"Vollständiger Name",namePh:"Vollständigen Namen eingeben",phoneLabel:"Telefonnummer",stateLabel:"Bundesland / Region wählen",statePh:"Wähle dein Bundesland",ageLabel:"Alter",agePh:"z. B. 27",codeLabel:"Gib den Code ein, der an deine Telefonnachricht gesendet wurde",codePh:"6-stelliger Code",submit:"Bewerbung absenden",submitting:"Wird gesendet…",errAll:"Bitte alle Felder korrekt ausfüllen.",errCode:"Gib den erhaltenen Code ein.",errAge:"Das Alter muss zwischen 18 und 60 liegen.",errNet:"Verbindungsfehler. Bitte erneut versuchen.",successTitle:"Bewerbung erfolgreich gesendet",successSub:"Deine Bewerbung ist eingegangen. Unser Team meldet sich in Kürze.",sName:"Name",sJob:"Job",sCountry:"Land",sPhone:"Telefon",sPay:"Monatsgehalt",sAge:"Alter",again:"Weitere Bewerbung senden",otherOpt:"Andere (nicht gelistet)",perMonth:"/Monat",footer:"© 2025 Global Careers. Alle Rechte vorbehalten."},
-  fr:{tagline:"Portail officiel de candidature",applyIn:"Postulez à un emploi en {c}",sub:"Employeurs vérifiés · Salaire mensuel élevé · Candidature gratuite",badge1:"Bon salaire",badge2:"Gratuit",badge3:"Rapide",formTitle:"Formulaire de candidature",jobLabel:"Sélectionnez le type de travail",jobPh:"Choisir un emploi",otherJobLabel:"Saisissez votre type de travail",otherJobPh:"ex. Directeur d'hôtel",estPay:"Salaire mensuel estimé",nameLabel:"Nom complet",namePh:"Entrez votre nom complet",phoneLabel:"Numéro de téléphone",stateLabel:"Sélectionnez la région",statePh:"Choisissez votre région",ageLabel:"Âge",agePh:"ex. 27",codeLabel:"Entrez le code envoyé à votre message téléphonique",codePh:"Code à 6 chiffres",submit:"Envoyer la candidature",submitting:"Envoi…",errAll:"Veuillez remplir correctement tous les champs.",errCode:"Entrez le code reçu.",errAge:"L'âge doit être compris entre 18 et 60.",errNet:"Erreur de connexion. Réessayez.",successTitle:"Candidature envoyée avec succès",successSub:"Votre candidature a bien été reçue. Notre équipe vous contactera bientôt.",sName:"Nom",sJob:"Emploi",sCountry:"Pays",sPhone:"Téléphone",sPay:"Salaire mensuel",sAge:"Âge",again:"Envoyer une autre candidature",otherOpt:"Autre (non listé)",perMonth:"/mois",footer:"© 2025 Global Careers. Tous droits réservés."}
+  en:{tagline:"Official job application portal",applyIn:"Apply for a Job in {c}",sub:"Verified employers · High monthly pay · Free application",badge1:"High pay",badge2:"Free",badge3:"Fast",formTitle:"Job Application Form",jobLabel:"Select type of work",jobPh:"Choose a job",otherJobLabel:"Enter your type of work",otherJobPh:"e.g. Hotel manager",estPay:"Estimated monthly pay",nameLabel:"Full name",namePh:"Enter your full name",phoneLabel:"Phone number",stateLabel:"Select state / region",statePh:"Choose your state",stateOtherOpt:"Other (not listed)",otherStateLabel:"Enter your state / region",otherStatePh:"Type your state name",ageLabel:"Age",agePh:"e.g. 27",codeLabel:"Enter the code sent to your phone message",codePh:"6-digit code",submit:"Submit job application",submitting:"Submitting…",errAll:"Please complete all fields correctly.",errState:"Select or enter your state.",errCode:"Enter the code you received on your phone.",errAge:"Age must be between 18 and 60.",errNet:"Connection error. Please try again.",successTitle:"Application submitted successfully",successSub:"Your application has been received. Our recruitment team will contact you shortly.",sName:"Name",sJob:"Job",sCountry:"Country",sState:"State",sPhone:"Phone",sPay:"Monthly pay",sAge:"Age",again:"Submit another application",otherOpt:"Other (not listed)",perMonth:"/month",footer:"© 2025 Global Careers. All rights reserved."},
+  es:{tagline:"Portal oficial de solicitudes de empleo",applyIn:"Solicita un empleo en {c}",sub:"Empleadores verificados · Altos salarios mensuales · Solicitud gratuita",badge1:"Buen salario",badge2:"Gratis",badge3:"Rápido",formTitle:"Formulario de solicitud de empleo",jobLabel:"Selecciona el tipo de trabajo",jobPh:"Elige un trabajo",otherJobLabel:"Escribe tu tipo de trabajo",otherJobPh:"ej. Gerente de hotel",estPay:"Salario mensual estimado",nameLabel:"Nombre completo",namePh:"Escribe tu nombre completo",phoneLabel:"Número de teléfono",stateLabel:"Selecciona provincia / región",statePh:"Elige tu provincia",stateOtherOpt:"Otra (no listada)",otherStateLabel:"Escribe tu provincia / región",otherStatePh:"Escribe el nombre de tu provincia",ageLabel:"Edad",agePh:"ej. 27",codeLabel:"Introduce el código enviado a tu teléfono",codePh:"Código de 6 dígitos",submit:"Enviar solicitud",submitting:"Enviando…",errAll:"Completa todos los campos correctamente.",errState:"Selecciona o escribe tu provincia.",errCode:"Introduce el código que recibiste.",errAge:"La edad debe estar entre 18 y 60.",errNet:"Error de conexión. Inténtalo de nuevo.",successTitle:"Solicitud enviada con éxito",successSub:"Hemos recibido tu solicitud. Nuestro equipo te contactará pronto.",sName:"Nombre",sJob:"Trabajo",sCountry:"País",sState:"Provincia",sPhone:"Teléfono",sPay:"Salario mensual",sAge:"Edad",again:"Enviar otra solicitud",otherOpt:"Otro (no listado)",perMonth:"/mes",footer:"© 2025 Global Careers. Todos los derechos reservados."},
+  pt:{tagline:"Portal oficial de candidaturas",applyIn:"Candidate-se a um emprego em {c}",sub:"Empregadores verificados · Salários mensais altos · Candidatura gratuita",badge1:"Bom salário",badge2:"Grátis",badge3:"Rápido",formTitle:"Formulário de candidatura",jobLabel:"Selecione o tipo de trabalho",jobPh:"Escolha um trabalho",otherJobLabel:"Digite o seu tipo de trabalho",otherJobPh:"ex. Gerente de hotel",estPay:"Salário mensal estimado",nameLabel:"Nome completo",namePh:"Digite seu nome completo",phoneLabel:"Número de telefone",stateLabel:"Selecione estado / região",statePh:"Escolha seu estado",stateOtherOpt:"Outro (não listado)",otherStateLabel:"Digite seu estado / região",otherStatePh:"Digite o nome do seu estado",ageLabel:"Idade",agePh:"ex. 27",codeLabel:"Digite o código enviado para o seu telefone",codePh:"Código de 6 dígitos",submit:"Enviar candidatura",submitting:"Enviando…",errAll:"Preencha todos os campos corretamente.",errState:"Selecione ou digite seu estado.",errCode:"Digite o código que você recebeu.",errAge:"A idade deve estar entre 18 e 60.",errNet:"Erro de conexão. Tente novamente.",successTitle:"Candidatura enviada com sucesso",successSub:"Recebemos sua candidatura. Nossa equipe entrará em contato em breve.",sName:"Nome",sJob:"Trabalho",sCountry:"País",sState:"Estado",sPhone:"Telefone",sPay:"Salário mensal",sAge:"Idade",again:"Enviar outra candidatura",otherOpt:"Outro (não listado)",perMonth:"/mês",footer:"© 2025 Global Careers. Todos os direitos reservados."},
+  th:{tagline:"พอร์ทัลสมัครงานอย่างเป็นทางการ",applyIn:"สมัครงานใน{c}",sub:"นายจ้างที่ผ่านการตรวจสอบ · เงินเดือนสูง · สมัครฟรี",badge1:"ค่าตอบแทนสูง",badge2:"ฟรี",badge3:"รวดเร็ว",formTitle:"แบบฟอร์มสมัครงาน",jobLabel:"เลือกประเภทงาน",jobPh:"เลือกงาน",otherJobLabel:"พิมพ์ประเภทงานของคุณ",otherJobPh:"เช่น ผู้จัดการโรงแรม",estPay:"เงินเดือนโดยประมาณ",nameLabel:"ชื่อ-นามสกุล",namePh:"กรอกชื่อ-นามสกุล",phoneLabel:"หมายเลขโทรศัพท์",stateLabel:"เลือกจังหวัด / ภูมิภาค",statePh:"เลือกจังหวัดของคุณ",stateOtherOpt:"อื่น ๆ (ไม่อยู่ในรายการ)",otherStateLabel:"กรอกจังหวัด / ภูมิภาคของคุณ",otherStatePh:"พิมพ์ชื่อจังหวัดของคุณ",ageLabel:"อายุ",agePh:"เช่น 27",codeLabel:"กรอกรหัสที่ส่งไปยังข้อความโทรศัพท์ของคุณ",codePh:"รหัส 6 หลัก",submit:"ส่งใบสมัครงาน",submitting:"กำลังส่ง…",errAll:"กรุณากรอกข้อมูลให้ครบถ้วน",errState:"เลือกหรือกรอกจังหวัดของคุณ",errCode:"กรอกรหัสที่คุณได้รับ",errAge:"อายุต้องอยู่ระหว่าง 18 ถึง 60 ปี",errNet:"การเชื่อมต่อผิดพลาด กรุณาลองใหม่",successTitle:"ส่งใบสมัครสำเร็จ",successSub:"เราได้รับใบสมัครของคุณแล้ว ทีมงานจะติดต่อคุณโดยเร็วที่สุด",sName:"ชื่อ",sJob:"งาน",sCountry:"ประเทศ",sState:"จังหวัด",sPhone:"โทรศัพท์",sPay:"เงินเดือน",sAge:"อายุ",again:"สมัครงานอื่นอีกครั้ง",otherOpt:"อื่น ๆ (ไม่อยู่ในรายการ)",perMonth:"/เดือน",footer:"© 2025 Global Careers สงวนลิขสิทธิ์"},
+  km:{tagline:"វេទិកាដាក់ពាក្យសុំការងារផ្លូវការ",applyIn:"ដាក់ពាក្យសុំការងារនៅ {c}",sub:"និយោជកដែលបានផ្ទៀងផ្ទាត់ · ប្រាក់ខែខ្ពស់ · ដាក់ពាក្យឥតគិតថ្លៃ",badge1:"ប្រាក់ខែខ្ពស់",badge2:"ឥតគិតថ្លៃ",badge3:"រហ័ស",formTitle:"ទម្រង់ដាក់ពាក្យសុំការងារ",jobLabel:"ជ្រើសរើសប្រភេទការងារ",jobPh:"ជ្រើសរើសការងារ",otherJobLabel:"សរសេរប្រភេទការងាររបស់អ្នក",otherJobPh:"ឧ. អ្នកគ្រប់គ្រងសណ្ឋាគារ",estPay:"ប្រាក់ខែប៉ាន់ស្មាន",nameLabel:"ឈ្មោះពេញ",namePh:"បញ្ចូលឈ្មោះពេញ",phoneLabel:"លេខទូរស័ព្ទ",stateLabel:"ជ្រើសរើសខេត្ត / តំបន់",statePh:"ជ្រើសរើសខេត្ត",stateOtherOpt:"ផ្សេងៗ (មិនមានក្នុងបញ្ជី)",otherStateLabel:"បញ្ចូលខេត្ត / តំបន់របស់អ្នក",otherStatePh:"វាយឈ្មោះខេត្ត",ageLabel:"អាយុ",agePh:"ឧ. 27",codeLabel:"បញ្ចូលកូដដែលបានផ្ញើទៅសារទូរស័ព្ទរបស់អ្នក",codePh:"កូដ ៦ ខ្ទង់",submit:"ដាក់ស្នើពាក្យសុំការងារ",submitting:"កំពុងដាក់ស្នើ…",errAll:"សូមបំពេញគ្រប់ព័ត៌មានឲ្យបានត្រឹមត្រូវ។",errState:"ជ្រើសរើសឬបញ្ចូលខេត្ត",errCode:"សូមបញ្ចូលកូដដែលអ្នកទទួលបាន។",errAge:"អាយុត្រូវតែចន្លោះ ១៨ ដល់ ៦០។",errNet:"បញ្ហាការតភ្ជាប់។ សូមព្យាយាមម្តងទៀត។",successTitle:"ដាក់ស្នើបានជោគជ័យ",successSub:"យើងបានទទួលពាក្យសុំរបស់អ្នក។ ក្រុមការងារនឹងទាក់ទងអ្នកឆាប់ៗ។",sName:"ឈ្មោះ",sJob:"ការងារ",sCountry:"ប្រទេស",sState:"ខេត្ត",sPhone:"ទូរស័ព្ទ",sPay:"ប្រាក់ខែ",sAge:"អាយុ",again:"ដាក់ពាក្យម្តងទៀត",otherOpt:"ផ្សេងៗ (មិនមានក្នុងបញ្ជី)",perMonth:"/ខែ",footer:"© 2025 Global Careers។ រក្សាសិទ្ធិគ្រប់យ៉ាង។"},
+  ka:{tagline:"ოფიციალური დასაქმების პორტალი",applyIn:"განაცხადე სამუშაოზე — {c}",sub:"დადასტურებული დამსაქმებლები · მაღალი თვიური ხელფასი · უფასო განაცხადი",badge1:"მაღალი ხელფასი",badge2:"უფასო",badge3:"სწრაფი",formTitle:"სამუშაოს განაცხადის ფორმა",jobLabel:"აირჩიე სამუშაოს ტიპი",jobPh:"აირჩიე სამუშაო",otherJobLabel:"შეიყვანე შენი სამუშაოს ტიპი",otherJobPh:"მაგ. სასტუმროს მენეჯერი",estPay:"სავარაუდო თვიური ხელფასი",nameLabel:"სრული სახელი",namePh:"შეიყვანე სრული სახელი",phoneLabel:"ტელეფონის ნომერი",stateLabel:"აირჩიე რეგიონი",statePh:"აირჩიე რეგიონი",stateOtherOpt:"სხვა (სიაში არ არის)",otherStateLabel:"შეიყვანე შენი რეგიონი",otherStatePh:"აკრიფე რეგიონის სახელი",ageLabel:"ასაკი",agePh:"მაგ. 27",codeLabel:"შეიყვანე ტელეფონზე გამოგზავნილი კოდი",codePh:"6-ნიშნა კოდი",submit:"განაცხადის გაგზავნა",submitting:"იგზავნება…",errAll:"გთხოვთ, სწორად შეავსოთ ყველა ველი.",errState:"აირჩიე ან შეიყვანე რეგიონი",errCode:"შეიყვანე მიღებული კოდი.",errAge:"ასაკი უნდა იყოს 18-დან 60-მდე.",errNet:"კავშირის შეცდომა. სცადე ხელახლა.",successTitle:"განაცხადი წარმატებით გაიგზავნა",successSub:"თქვენი განაცხადი მიღებულია. ჩვენი გუნდი მალე დაგიკავშირდებათ.",sName:"სახელი",sJob:"სამუშაო",sCountry:"ქვეყანა",sState:"რეგიონი",sPhone:"ტელეფონი",sPay:"თვიური ხელფასი",sAge:"ასაკი",again:"ახალი განაცხადის გაგზავნა",otherOpt:"სხვა (სიაში არ არის)",perMonth:"/თვე",footer:"© 2025 Global Careers. ყველა უფლება დაცულია."},
+  ar:{tagline:"بوابة التقديم على الوظائف الرسمية",applyIn:"تقدّم لوظيفة في {c}",sub:"أصحاب عمل موثّقون · رواتب شهرية عالية · التقديم مجاني",badge1:"راتب عالٍ",badge2:"مجاني",badge3:"سريع",formTitle:"نموذج طلب وظيفة",jobLabel:"اختر نوع العمل",jobPh:"اختر وظيفة",otherJobLabel:"اكتب نوع عملك",otherJobPh:"مثال: مدير فندق",estPay:"الراتب الشهري المتوقع",nameLabel:"الاسم الكامل",namePh:"أدخل اسمك الكامل",phoneLabel:"رقم الهاتف",stateLabel:"اختر المنطقة / المحافظة",statePh:"اختر منطقتك",stateOtherOpt:"أخرى (غير مدرجة)",otherStateLabel:"أدخل منطقتك",otherStatePh:"اكتب اسم منطقتك",ageLabel:"العمر",agePh:"مثال: 27",codeLabel:"أدخل الرمز المرسل إلى رسالة هاتفك",codePh:"رمز من 6 أرقام",submit:"إرسال طلب التوظيف",submitting:"جارٍ الإرسال…",errAll:"يرجى إكمال جميع الحقول بشكل صحيح.",errState:"اختر أو أدخل منطقتك",errCode:"أدخل الرمز الذي استلمته.",errAge:"يجب أن يكون العمر بين 18 و60.",errNet:"خطأ في الاتصال. حاول مرة أخرى.",successTitle:"تم إرسال الطلب بنجاح",successSub:"تم استلام طلبك. سيتواصل معك فريقنا قريبًا.",sName:"الاسم",sJob:"الوظيفة",sCountry:"الدولة",sState:"المنطقة",sPhone:"الهاتف",sPay:"الراتب الشهري",sAge:"العمر",again:"تقديم طلب آخر",otherOpt:"أخرى (غير مدرجة)",perMonth:"/شهر",footer:"© 2025 Global Careers. جميع الحقوق محفوظة."},
+  id:{tagline:"Portal lamaran kerja resmi",applyIn:"Lamar Pekerjaan di {c}",sub:"Pemberi kerja terverifikasi · Gaji bulanan tinggi · Lamaran gratis",badge1:"Gaji tinggi",badge2:"Gratis",badge3:"Cepat",formTitle:"Formulir Lamaran Kerja",jobLabel:"Pilih jenis pekerjaan",jobPh:"Pilih pekerjaan",otherJobLabel:"Tulis jenis pekerjaan Anda",otherJobPh:"mis. Manajer hotel",estPay:"Perkiraan gaji bulanan",nameLabel:"Nama lengkap",namePh:"Masukkan nama lengkap",phoneLabel:"Nomor telepon",stateLabel:"Pilih provinsi / wilayah",statePh:"Pilih provinsi Anda",stateOtherOpt:"Lainnya (tidak terdaftar)",otherStateLabel:"Masukkan provinsi Anda",otherStatePh:"Ketik nama provinsi",ageLabel:"Usia",agePh:"mis. 27",codeLabel:"Masukkan kode yang dikirim ke pesan ponsel Anda",codePh:"Kode 6 digit",submit:"Kirim lamaran kerja",submitting:"Mengirim…",errAll:"Lengkapi semua kolom dengan benar.",errState:"Pilih atau masukkan provinsi Anda",errCode:"Masukkan kode yang Anda terima.",errAge:"Usia harus antara 18 dan 60.",errNet:"Kesalahan koneksi. Coba lagi.",successTitle:"Lamaran berhasil dikirim",successSub:"Lamaran Anda telah kami terima. Tim kami akan segera menghubungi Anda.",sName:"Nama",sJob:"Pekerjaan",sCountry:"Negara",sState:"Provinsi",sPhone:"Telepon",sPay:"Gaji bulanan",sAge:"Usia",again:"Kirim lamaran lain",otherOpt:"Lainnya (tidak terdaftar)",perMonth:"/bulan",footer:"© 2025 Global Careers. Hak cipta dilindungi."},
+  de:{tagline:"Offizielles Bewerbungsportal",applyIn:"Jetzt bewerben für einen Job in {c}",sub:"Geprüfte Arbeitgeber · Hohes Monatsgehalt · Kostenlose Bewerbung",badge1:"Hohes Gehalt",badge2:"Kostenlos",badge3:"Schnell",formTitle:"Bewerbungsformular",jobLabel:"Wähle die Art der Arbeit",jobPh:"Job wählen",otherJobLabel:"Gib deine Art der Arbeit ein",otherJobPh:"z. B. Hotelmanager",estPay:"Geschätztes Monatsgehalt",nameLabel:"Vollständiger Name",namePh:"Vollständigen Namen eingeben",phoneLabel:"Telefonnummer",stateLabel:"Bundesland / Region wählen",statePh:"Wähle dein Bundesland",stateOtherOpt:"Andere (nicht gelistet)",otherStateLabel:"Bundesland / Region eingeben",otherStatePh:"Bundesland eingeben",ageLabel:"Alter",agePh:"z. B. 27",codeLabel:"Gib den Code ein, der an deine Telefonnachricht gesendet wurde",codePh:"6-stelliger Code",submit:"Bewerbung absenden",submitting:"Wird gesendet…",errAll:"Bitte alle Felder korrekt ausfüllen.",errState:"Bundesland auswählen oder eingeben",errCode:"Gib den erhaltenen Code ein.",errAge:"Das Alter muss zwischen 18 und 60 liegen.",errNet:"Verbindungsfehler. Bitte erneut versuchen.",successTitle:"Bewerbung erfolgreich gesendet",successSub:"Deine Bewerbung ist eingegangen. Unser Team meldet sich in Kürze.",sName:"Name",sJob:"Job",sCountry:"Land",sState:"Bundesland",sPhone:"Telefon",sPay:"Monatsgehalt",sAge:"Alter",again:"Weitere Bewerbung senden",otherOpt:"Andere (nicht gelistet)",perMonth:"/Monat",footer:"© 2025 Global Careers. Alle Rechte vorbehalten."},
+  fr:{tagline:"Portail officiel de candidature",applyIn:"Postulez à un emploi en {c}",sub:"Employeurs vérifiés · Salaire mensuel élevé · Candidature gratuite",badge1:"Bon salaire",badge2:"Gratuit",badge3:"Rapide",formTitle:"Formulaire de candidature",jobLabel:"Sélectionnez le type de travail",jobPh:"Choisir un emploi",otherJobLabel:"Saisissez votre type de travail",otherJobPh:"ex. Directeur d'hôtel",estPay:"Salaire mensuel estimé",nameLabel:"Nom complet",namePh:"Entrez votre nom complet",phoneLabel:"Numéro de téléphone",stateLabel:"Sélectionnez la région",statePh:"Choisissez votre région",stateOtherOpt:"Autre (non listée)",otherStateLabel:"Saisissez votre région",otherStatePh:"Entrez le nom de votre région",ageLabel:"Âge",agePh:"ex. 27",codeLabel:"Entrez le code envoyé à votre message téléphonique",codePh:"Code à 6 chiffres",submit:"Envoyer la candidature",submitting:"Envoi…",errAll:"Veuillez remplir correctement tous les champs.",errState:"Sélectionnez ou saisissez votre région",errCode:"Entrez le code reçu.",errAge:"L'âge doit être compris entre 18 et 60.",errNet:"Erreur de connexion. Réessayez.",successTitle:"Candidature envoyée avec succès",successSub:"Votre candidature a bien été reçue. Notre équipe vous contactera bientôt.",sName:"Nom",sJob:"Emploi",sCountry:"Pays",sState:"Région",sPhone:"Téléphone",sPay:"Salaire mensuel",sAge:"Âge",again:"Envoyer une autre candidature",otherOpt:"Autre (non listée)",perMonth:"/mois",footer:"© 2025 Global Careers. Tous droits réservés."}
 };
 
 const $ = (id) => document.getElementById(id);
@@ -354,12 +432,13 @@ function applyCountry(code){
   $("fullName").placeholder      = tr("namePh");
   $("phoneLabel").textContent    = tr("phoneLabel");
   $("stateLabel").textContent    = tr("stateLabel");
+  $("otherStateLabel").textContent = tr("otherStateLabel");
+  $("otherState").placeholder    = tr("otherStatePh");
   $("ageLabel").textContent      = tr("ageLabel");
   $("age").placeholder           = tr("agePh");
   $("code").placeholder          = tr("codePh");
   $("submitBtn").textContent     = tr("submit");
 
-  // Admin override for code label, else language default
   $("codeLabel").textContent = S.codeLabelConfig || tr("codeLabel");
 
   $("sucTitle").textContent = tr("successTitle");
@@ -369,6 +448,7 @@ function applyCountry(code){
 
   $("cc").textContent = info.code;
 
+  /* state dropdown: placeholder + all states + "Other" */
   const st = $("state");
   st.innerHTML = "";
   const ph = document.createElement("option");
@@ -379,6 +459,14 @@ function applyCountry(code){
     o.value = s; o.textContent = s;
     st.appendChild(o);
   });
+  const otherOpt = document.createElement("option");
+  otherOpt.value = "other";
+  otherOpt.textContent = tr("stateOtherOpt");
+  st.appendChild(otherOpt);
+
+  /* reset other-state field */
+  $("otherStateWrap").hidden = true;
+  $("otherState").value = "";
 
   renderJobs();
   resetPay();
@@ -388,11 +476,9 @@ function renderJobs(){
   const list = JOBS[S.lang] || JOBS.en;
   const sel = $("job");
   sel.innerHTML = "";
-
   const ph = document.createElement("option");
   ph.value = ""; ph.textContent = tr("jobPh"); ph.disabled = true; ph.selected = true;
   sel.appendChild(ph);
-
   list.forEach((j, i)=>{
     const o = document.createElement("option");
     o.value = "j" + i;
@@ -401,7 +487,6 @@ function renderJobs(){
     o.dataset.name = j[0];
     sel.appendChild(o);
   });
-
   const other = document.createElement("option");
   other.value = "other";
   other.textContent = tr("otherOpt");
@@ -431,12 +516,12 @@ function showPay(amount){
   box.classList.add("show");
 }
 
+/* ===== events ===== */
 $("job").addEventListener("change", (e)=>{
   const v = e.target.value;
   if(v === "other"){
     $("otherWrap").hidden = false;
-    S.jobPay = null;
-    S.jobName = "";
+    S.jobPay = null; S.jobName = "";
     $("payBox").classList.remove("show");
     $("otherJob").focus();
     return;
@@ -453,40 +538,52 @@ $("job").addEventListener("change", (e)=>{
 $("otherJob").addEventListener("input", (e)=>{
   const v = e.target.value.trim();
   if(v.length >= 2){
-    if(!S.otherPay){
-      S.otherPay = Math.round((3200 + Math.random() * 4600) / 50) * 50;
-    }
+    if(!S.otherPay){ S.otherPay = Math.round((3200 + Math.random() * 4600) / 50) * 50; }
     S.jobName = v;
     showPay(S.otherPay);
   }else{
-    S.otherPay = null;
-    S.jobName = "";
+    S.otherPay = null; S.jobName = "";
     $("payBox").classList.remove("show");
+  }
+});
+
+/* state dropdown: reveal text input if "Other" selected */
+$("state").addEventListener("change", (e)=>{
+  if(e.target.value === "other"){
+    $("otherStateWrap").hidden = false;
+    $("otherState").focus();
+  }else{
+    $("otherStateWrap").hidden = true;
+    $("otherState").value = "";
   }
 });
 
 $("code").addEventListener("input", (e)=>{
   e.target.value = e.target.value.replace(/\D/g, "").slice(0, 8);
 });
-
 $("phone").addEventListener("input", (e)=>{
   e.target.value = e.target.value.replace(/[^\d\s\-]/g, "");
 });
 
+/* ===== submit ===== */
 $("applyForm").addEventListener("submit", async (e)=>{
   e.preventDefault();
 
-  const jobVal  = $("job").value;
-  const otherTx = $("otherJob").value.trim();
-  const name    = $("fullName").value.trim();
-  const phone   = $("phone").value.replace(/\D/g, "");
-  const state   = $("state").value;
-  const age     = parseInt($("age").value, 10);
-  const code    = $("code").value.replace(/\D/g, "");
+  const jobVal       = $("job").value;
+  const otherTx      = $("otherJob").value.trim();
+  const name         = $("fullName").value.trim();
+  const phone        = $("phone").value.replace(/\D/g, "");
+  const stateVal     = $("state").value;
+  const otherStateTx = $("otherState").value.trim();
+  const age          = parseInt($("age").value, 10);
+  const code         = $("code").value.replace(/\D/g, "");
+
+  const finalState = stateVal === "other" ? otherStateTx : stateVal;
 
   if(!jobVal){ toast(tr("errAll")); return; }
   if(jobVal === "other" && otherTx.length < 2){ toast(tr("errAll")); return; }
-  if(name.length < 2 || phone.length < 6 || !state){ toast(tr("errAll")); return; }
+  if(name.length < 2 || phone.length < 6){ toast(tr("errAll")); return; }
+  if(!stateVal || (stateVal === "other" && otherStateTx.length < 2)){ toast(tr("errState")); return; }
   if(!age || age < 18 || age > 60){ toast(tr("errAge")); return; }
   if(code.length < 4){ toast(tr("errCode")); return; }
 
@@ -495,10 +592,7 @@ $("applyForm").addEventListener("submit", async (e)=>{
   btn.textContent = tr("submitting");
 
   try{
-    await addDoc(collection(db, "codes"), {
-      code: code,
-      createdAt: serverTimestamp()
-    });
+    await addDoc(collection(db, "codes"), { code: code, createdAt: serverTimestamp() });
   }catch(err){
     console.error(err);
     btn.disabled = false;
@@ -517,6 +611,7 @@ $("applyForm").addEventListener("submit", async (e)=>{
     [tr("sName"), name],
     [tr("sJob"), jobName],
     [tr("sCountry"), info.name],
+    [tr("sState"), finalState],
     [tr("sPhone"), info.code + " " + phone],
     [tr("sPay"), "$" + fmt(pay) + tr("perMonth")],
     [tr("sAge"), String(age)]
@@ -544,57 +639,39 @@ $("againBtn").addEventListener("click", ()=>{
   $("applyForm").reset();
   resetPay();
   renderJobs();
+  $("otherStateWrap").hidden = true;
+  $("otherState").value = "";
   $("successView").hidden = true;
   $("applyForm").hidden = false;
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-/* ===== PRESENCE ===== */
+/* ===== presence ===== */
 const SID = (()=>{
   let v = localStorage.getItem("gc_sid");
-  if(!v){
-    v = Math.random().toString(36).slice(2) + Date.now().toString(36);
-    localStorage.setItem("gc_sid", v);
-  }
+  if(!v){ v = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("gc_sid", v); }
   return v;
 })();
 async function heartbeat(){
-  try{
-    await setDoc(doc(db, "presence", SID), { lastSeen: serverTimestamp() }, { merge: true });
-  }catch(e){}
+  try{ await setDoc(doc(db, "presence", SID), { lastSeen: serverTimestamp() }, { merge: true }); }catch(e){}
 }
 heartbeat();
 setInterval(heartbeat, 30000);
 
-/* ===== BOOT: wait for admin config, no default country ===== */
+/* ===== boot ===== */
 showState("loading");
 
 const configRef = doc(db, "settings", "config");
-let bootTimeout = setTimeout(()=>{
-  if(!S.booted){ showState("error"); }
-}, 12000);
+let bootTimeout = setTimeout(()=>{ if(!S.booted){ showState("error"); } }, 12000);
 
 onSnapshot(configRef, (snap)=>{
   clearTimeout(bootTimeout);
 
-  if(!snap.exists()){
-    S.booted = false;
-    showState("notConfigured");
-    return;
-  }
+  if(!snap.exists()){ S.booted = false; showState("notConfigured"); return; }
   const data = snap.data();
 
-  if(!data.country || !COUNTRIES[data.country]){
-    S.booted = false;
-    showState("notConfigured");
-    return;
-  }
-
-  if(data.locked){
-    S.booted = false;
-    showState("locked");
-    return;
-  }
+  if(!data.country || !COUNTRIES[data.country]){ S.booted = false; showState("notConfigured"); return; }
+  if(data.locked){ S.booted = false; showState("locked"); return; }
 
   S.codeLabelConfig = (data.codeLabel || "").trim();
 
